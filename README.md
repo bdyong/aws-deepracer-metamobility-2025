@@ -1,9 +1,5 @@
 # 🏆 AWS DeepRacer: 2025 METAmobility 자율주행 자동차 경진대회 대상
 
-<p align="center">
-  <img src="images/1797537832273_image.png" width="220" alt="AWS DeepRacer League 패치">
-</p>
-
 실내 체육관 트랙에서 생긴 **조명 빛 반사 문제**를 찾아내고 해결해서, **AWS DeepRacer** 강화학습 모델로 대상(전북특별자치도지사상)을 받은 프로젝트입니다.
 
 <br>
